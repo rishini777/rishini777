@@ -212,15 +212,6 @@ Hey! I'm **Rishini Tummuru**, a Computer Science undergraduate passionate about 
 
 ## 🌱 CURRENTLY LEARNING
 
-**Full Stack Development | ServiceNow | Python | Data Structures & Algorithms**
-
-</div>
-
-
-<div align="center">
-
-## 🌱 CURRENTLY LEARNING
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Mastering+JavaScript+Fundamentals;Practising+Python+and+OOP;Learning+Data+Structures+and+Algorithms;Exploring+ServiceNow+Development;Building+Full+Stack+Applications"/>
 
 </div>
