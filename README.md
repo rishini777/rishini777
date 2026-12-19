@@ -182,19 +182,11 @@ Hey! I'm **Rishini Tummuru**, a Computer Science undergraduate passionate about 
 
 <div align="center">
 
-## 📈 CONTRIBUTION ACTIVITY
+## 📈 GITHUB CONTRIBUTIONS
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rishini777&bg_color=0d1117&color=00d4ff&line=8a2be2&point=ffffff&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-<div align="center">
-
-## 🐍 CONTRIBUTION SNAKE
-
-<img src="https://raw.githubusercontent.com/rishini777/rishini777/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+<a href="https://github.com/rishini777">
+  <img src="https://img.shields.io/badge/VIEW_MY_CONTRIBUTIONS-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Contributions"/>
+</a>
 
 </div>
 
@@ -204,21 +196,26 @@ Hey! I'm **Rishini Tummuru**, a Computer Science undergraduate passionate about 
 
 ## 🏆 ACHIEVEMENTS
 
-<img src="https://github-profile-trophy.vercel.app/?username=rishini777&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%"/>
+🥇 **Winner – Debate & JAM Competitions | Bectagon 2K25**
 
-<br/><br/>
+🏅 **Winner – Technical Quiz | C. R. Reddy Engineering College**
 
-🥇 Winner – Debate & JAM Competitions at Bectagon 2K25
+👩‍💻 **Team Lead – MIC Hackathon**
 
-🥇 Winner – Technical Quiz at C. R. Reddy Engineering College
-
-👩‍💻 Team Lead – MIC Hackathon
-
-🎓 ServiceNow Certified System Administrator
+🎓 **ServiceNow Certified System Administrator (CSA)**
 
 </div>
 
 ---
+
+<div align="center">
+
+## 🌱 CURRENTLY LEARNING
+
+**Full Stack Development | ServiceNow | Python | Data Structures & Algorithms**
+
+</div>
+
 
 <div align="center">
 
