@@ -1,205 +1,210 @@
  <div align="center">
 
-# 👋 Hi, I'm Tummuru Rishini
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1020&height=190&section=header&text=RISHINI%20TUMMURU&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=CODE%20%7C%20CREATE%20%7C%20EVOLVE&descSize=16&descAlignY=68&animation=fadeIn" width="100%"/>
 
-### Computer Science Undergraduate | Full Stack Developer | ServiceNow Certified Developer
+### Building ideas into applications that make a difference.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2193b0,100:6dd5ed&height=180&section=header&text=Welcome%20to%20My%20GitHub&fontSize=32&fontColor=ffffff&animation=fadeIn" width="100%" />
+**CSE Undergraduate · Full Stack Developer · ServiceNow Certified**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rishini777.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rishini-tummuru/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/rishini777)
+[Portfolio](https://rishini777.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/rishini-tummuru/) · [GitHub](https://github.com/rishini777)
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## 01 / A LITTLE ABOUT ME
 
-I'm a Computer Science and Engineering undergraduate at **Seshadri Rao Gudlavalleru Engineering College**, graduating in 2027.
+Hey! I'm **Rishini**, a Computer Science undergraduate who enjoys understanding how things work and turning ideas into real applications.
 
-I'm passionate about software development, building practical applications, and exploring emerging technologies.
+I don't want to limit myself to just one technology. I enjoy exploring different areas of software development, from creating interactive web applications to building enterprise solutions using ServiceNow.
 
-- 🎓 B.Tech in Computer Science and Engineering (2023–2027)
-- 📊 CGPA: 9.01/10
-- 🏅 ServiceNow Certified System Administrator (CSA)
-- 🏅 ServiceNow Certified Application Developer (CAD)
-- 💻 Interested in Full Stack Development, Python, JavaScript and ServiceNow.
-- 🌱 Currently strengthening my knowledge of Data Structures, OOP and software development.
-- 🚀 Enjoy building projects and learning new technologies.
+```python
+developer = {
+    "name": "Tummuru Rishini",
+    "education": "B.Tech CSE",
+    "graduation": 2027,
+    "cgpa": "9.01/10",
+    "certifications": ["ServiceNow CSA", "ServiceNow CAD"],
+    "interests": [
+        "Full Stack Development",
+        "Enterprise Applications",
+        "Artificial Intelligence",
+        "Problem Solving"
+    ],
+    "mindset": "Learn. Build. Improve. Repeat."
+}
 
----
-
-## 🛠️ Technical Skills
-
-### 💻 Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🌐 Frontend Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-### ⚙️ Backend Development
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
-
-### 🗄️ Databases
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### ☁️ ServiceNow Development
-
-![ServiceNow](https://img.shields.io/badge/ServiceNow-293E40?style=for-the-badge&logo=servicenow&logoColor=white)
-
-- ServiceNow Certified System Administrator (CSA)
-- ServiceNow Certified Application Developer (CAD)
-- Application Development
-- Tables, Forms, Lists and Modules
-- Custom Tables and Fields
-- Record Producers
-- Employee Center
-- UI Policies and Client Scripts
-- Business Rules
-- GlideRecord and GlideSystem
-- Script Includes
-- Flow Designer
-- Notifications and Approvals
-- Roles and Access Control Lists (ACLs)
-- Reports and Dashboards
-
-### 🤖 AI & Machine Learning
-
-- Machine Learning
-- Deep Learning
-- Sentiment Analysis
-- Comment Moderation
-- Natural Language Processing fundamentals
-
-### 🧠 Computer Science Fundamentals
-
-- Object-Oriented Programming (OOP)
-- Data Structures and Algorithms (DSA)
-- Database Management Systems (DBMS)
-
-### 🔧 Development Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+print("Always building something new!")
+```
 
 ---
 
-## 🚀 Featured Projects
+## 02 / MY TECHNOLOGY TOOLBOX
 
-### 1. Book A Doctor System
+*Technologies I've worked with and used in my projects.*
 
-**Technologies:** React, Vite, Node.js, Express.js, MongoDB, JWT, Socket.io
+**PROGRAMMING**
 
-A full-stack healthcare application for managing doctors, patients, appointments and medical reports.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-- Developed a responsive healthcare application.
-- Integrated frontend, backend, database and REST APIs.
-- Implemented authentication and role-based access control.
-- Added appointment management, search, pagination and real-time notifications.
+**FRONTEND**
 
-🔗 [View Repository](https://github.com/rishini777/Book-A-Doctor-System)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-### 2. Mental Wellness Platform
+**BACKEND & DATABASES**
 
-**Technologies:** React, TypeScript, Node.js, Express.js, MongoDB, JWT
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
 
-An anonymous emotional wellness platform featuring mood tracking and supportive community interactions.
+**ENTERPRISE DEVELOPMENT**
 
-- Developed anonymous community features.
-- Integrated sentiment analysis and comment moderation.
-- Implemented authentication and responsive interfaces.
-- Built modular frontend and backend components.
+![ServiceNow](https://img.shields.io/badge/ServiceNow-293E40?style=flat-square&logo=servicenow&logoColor=white)
 
-🔗 [View Repository](https://github.com/rishini777/Mental-Wellness-Platform)
+`CSA` `CAD` `Employee Center` `Record Producers` `UI Policies` `Client Scripts` `Business Rules` `GlideRecord` `Flow Designer` `ACLs`
 
-### 3. Employee Raise Issue – ServiceNow
+**AI / ML & TOOLS**
 
-**Technologies:** ServiceNow, Employee Center, Record Producer, UI Policies
+`Machine Learning` `Deep Learning` `Sentiment Analysis` `Git` `GitHub` `VS Code` `Jupyter Notebook`
 
-An employee issue-management application built using the ServiceNow platform.
+**CORE COMPUTER SCIENCE**
 
-- Created a custom Employee Raise Issue table.
-- Configured Record Producers for structured issue submission.
-- Implemented UI Policies and issue tracking workflows.
+`OOP` `Data Structures & Algorithms` `DBMS`
 
-🔗 [View Repository](https://github.com/rishini777/Employee-Raise-Issue-ServiceNow)
+---
 
-### Other Projects
+## 03 / THINGS I'VE BUILT
 
-| Project | Description |
+*I learn best by building. Here are some projects that represent my development journey.*
+
+### 01. Book A Doctor
+<sub>HEALTHCARE · FULL STACK DEVELOPMENT</sub>
+
+A healthcare platform connecting patients and doctors through appointment booking and management.
+
+- Patient, doctor and admin functionality.
+- Authentication and role-based access.
+- Appointment management and medical reports.
+- Real-time notifications using Socket.io.
+
+`React` `Node.js` `Express` `MongoDB` `JWT` `Socket.io`
+
+[Explore Repository →](https://github.com/rishini777/Book-A-Doctor-System)
+
+---
+
+### 02. Mental Wellness Platform
+<sub>AI · SOCIAL PLATFORM · EMOTIONAL WELLNESS</sub>
+
+An anonymous platform designed to encourage emotional expression and supportive communities.
+
+- Anonymous posting and mood tracking.
+- Sentiment analysis.
+- Comment moderation and profanity detection.
+- Authentication and community features.
+
+`React` `TypeScript` `Node.js` `MongoDB` `JWT`
+
+[Explore Repository →](https://github.com/rishini777/Mental-Wellness-Platform)
+
+---
+
+### 03. Employee Raise Issue
+<sub>ENTERPRISE APPLICATION · SERVICENOW</sub>
+
+An employee issue-management application built on the ServiceNow platform.
+
+- Custom issue-management table.
+- Record Producer for submitting employee issues.
+- Issue categories and ticket tracking.
+- UI Policies for structured form behavior.
+
+`ServiceNow` `Employee Center` `Record Producer` `UI Policies`
+
+[Explore Repository →](https://github.com/rishini777/Employee-Raise-Issue-ServiceNow)
+
+---
+
+### MORE EXPERIMENTS
+
+| Project | Area |
 |---|---|
-| [Personal Portfolio](https://github.com/rishini777/portfolio) | Personal portfolio website |
-| [HematoVision](https://github.com/rishini777/HematoVision) | AI-powered blood cell analysis and disease detection |
-| [AuraLibrary](https://github.com/rishini777/AuraLibrary-AI-Smart-Management-System) | AI-based library management system |
-| [Flutter Projects](https://github.com/rishini777/Flutter-Projects) | Flutter application development |
+| [Portfolio Website](https://github.com/rishini777/portfolio) | Web Development |
+| [HematoVision](https://github.com/rishini777/HematoVision) | Deep Learning |
+| [AuraLibrary](https://github.com/rishini777/AuraLibrary-AI-Smart-Management-System) | AI & Management |
+| [Flutter Projects](https://github.com/rishini777/Flutter-Projects) | Mobile Development |
 
 ---
 
-## 🏅 Certifications
+## 04 / MY LEARNING JOURNEY
 
-- 🥇 ServiceNow Certified Application Developer (CAD) – August 14, 2026
-- 🥇 ServiceNow Certified System Administrator (CSA) – June 24, 2026
+I believe learning doesn't stop after completing a project.
+
+| Area | Current focus |
+|---|---|
+| JavaScript | Fundamentals and practical applications |
+| Programming | Python, OOP concepts |
+| Problem Solving | Data Structures & Algorithms |
+| Full Stack | .NET technologies |
+| Enterprise | ServiceNow application development |
+
+*My goal is to become a developer who understands not just how to write code, but why a solution works.*
 
 ---
 
-## 🏆 Achievements
+## 05 / CERTIFICATIONS & MILESTONES
+
+<sub>PROFESSIONAL CERTIFICATIONS</sub>
+
+- **ServiceNow Certified Application Developer (CAD)** | August 2026
+- **ServiceNow Certified System Administrator (CSA)** | June 2026
+
+<sub>ACHIEVEMENTS</sub>
 
 - 🥇 First Place – Idea Presentation Competition, HelloRide (2024)
-- 🥇 First Place – Technical Quiz Competition, C. R. Reddy Engineering College (2024)
-- 🎓 Academic Excellence – Maintaining 9.01/10 CGPA in B.Tech CSE.
+- 🥇 First Place – Technical Quiz, C. R. Reddy Engineering College (2024)
+- 🎓 Academic Excellence – 9.01/10 CGPA in B.Tech CSE
 
 ---
 
-## 📊 GitHub Statistics
+## 06 / GITHUB ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rishini777&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=rishini777&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishini777&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishini777&layout=compact&theme=tokyonight&hide_border=true" width="49%"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=rishini777&theme=tokyonight&hide_border=true" width="75%"/>
 
 </div>
 
 ---
 
-## 🔥 GitHub Contribution Streak
+## 07 / LET'S CONNECT
+
+I'm always interested in connecting with people who enjoy technology, building projects and sharing ideas.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=rishini777&theme=tokyonight&hide_border=true" width="70%" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rishini-tummuru/)
 
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github)](https://github.com/rishini777)
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-See_My_Work-6C63FF?style=for-the-badge&logo=googlechrome)](https://rishini777.github.io/portfolio/)
 
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tummuru_Rishini-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rishini-tummuru/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-rishini777-181717?style=for-the-badge&logo=github)](https://github.com/rishini777)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-6C63FF?style=for-the-badge&logo=googlechrome)](https://rishini777.github.io/portfolio/)
-
-📧 **Email:** rishini777@gmail.com
+📩 **rishini777@gmail.com**
 
 </div>
 
@@ -207,25 +212,10 @@ An employee issue-management application built using the ServiceNow platform.
 
 <div align="center">
 
-### 💡 "Learning, Building and Growing One Project at a Time."
+### "Great things are built one line of code at a time."
 
-⭐ Thanks for visiting my GitHub profile!
+*Thanks for stopping by. Keep creating!*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2193b0,100:6dd5ed&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1020&height=100&section=footer" width="100%"/>
 
 </div>
-
-<!--
-**rishini777/rishini777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
