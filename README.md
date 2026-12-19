@@ -3,17 +3,21 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=230&section=header&text=RISHINI%20TUMMURU&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Dreamer%20%7C%20Builder&descSize=18&descAlignY=58&animation=twinkling" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Rishini!;Computer+Science+Undergraduate;Full+Stack+Developer+in+Progress;ServiceNow+Developer;Exploring+AI+and+Machine+Learning;Turning+Ideas+Into+Reality!" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Rishini!;Computer+Science+Undergraduate;Full+Stack+Developer+in+Progress;ServiceNow+Developer;Exploring+AI+and+Machine+Learning;Turning+Ideas+Into+Reality!" />
 
 <br/>
 
+<a href="https://rishini777.github.io/portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/rishini-tummuru/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="https://github.com/rishini777">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+
 <img src="https://komarev.com/ghpvc/?username=rishini777&label=PROFILE%20VISITORS&color=00d4ff&style=for-the-badge"/>
-
-<br/><br/>
-
-<a href="https://rishini777.github.io/portfolio/">🌐 Portfolio</a> •
-<a href="https://www.linkedin.com/in/rishini-tummuru/">💼 LinkedIn</a> •
-<a href="https://github.com/rishini777">🐙 GitHub</a>
 
 </div>
 
@@ -21,19 +25,15 @@
 
 ## ✨ ABOUT ME
 
-Hey! I'm **Rishini Tummuru**, a Computer Science undergraduate who loves exploring technology and building practical applications.
+Hey! I'm **Rishini Tummuru**, a Computer Science undergraduate passionate about software development and emerging technologies.
 
-I'm interested in software development, enterprise applications and artificial intelligence. I enjoy learning new technologies and turning ideas into working projects.
-
-- 🎓 B.Tech in Computer Science (2023–2027)
+- 🎓 B.Tech Computer Science and Engineering (2023–2027)
 - 📊 CGPA: 9.01/10
-- 💻 Interested in Full Stack Development
-- ⚙️ ServiceNow CSA Certified | CAD Learning in Progress
-- 🤖 Exploring AI and Machine Learning
-- 🌱 Currently strengthening Python, JavaScript, OOP and DSA.
-- 🚀 Always excited to build something new!
-
-> "Learning never stops when curiosity leads the way."
+- 💻 Interested in Full Stack Development.
+- ⚙️ ServiceNow Certified System Administrator (CSA).
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🌱 Currently learning Python, JavaScript, OOP and Data Structures.
+- 🚀 Love building practical applications and solving problems.
 
 ---
 
@@ -43,23 +43,23 @@ I'm interested in software development, enterprise applications and artificial i
 
 ### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,c,js,java" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=python,c,js,java"/>
 
 ### 🌐 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,react,ts" alt="Frontend Skills"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,ts"/>
 
 ### ⚙️ Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,flask" alt="Backend Skills"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,flask"/>
 
 ### 🗄️ Databases
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Databases"/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql"/>
 
 ### 🛠️ Tools and Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,flutter" alt="Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,flutter"/>
 
 <br/>
 
@@ -72,44 +72,141 @@ I'm interested in software development, enterprise applications and artificial i
 
 <div align="center">
 
-## 🚀 PROJECTS
+# 🚀 FEATURED PROJECTS
 
-*Ideas, experiments and applications I've built.*
+*Some things I've built with curiosity and code.*
 
 </div>
 
-### 🩺 01. Book A Doctor
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A full-stack healthcare application for booking doctor appointments and managing patients, doctors and appointments.
+<h3 align="center">🩺 Book A Doctor</h3>
 
-**Technologies:** React, Node.js, Express, MongoDB, JavaScript.
+<div align="center">
 
-<a href="https://github.com/rishini777/Book-A-Doctor-System">🔗 View Project</a>
+<a href="https://github.com/rishini777/Book-A-Doctor-System">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=rishini777&repo=Book-A-Doctor-System&theme=tokyonight&hide_border=true" width="100%"/>
+</a>
 
-### 🧠 02. Mental Wellness Platform
+</div>
 
-An anonymous digital platform designed to support emotional wellness through mood tracking, anonymous posts and community interaction.
+A full-stack healthcare platform that helps patients book appointments and manage doctor information.
 
-**Technologies:** TypeScript, React, Node.js, MongoDB.
+**Tech Stack**
 
-<a href="https://github.com/rishini777/Mental-Wellness-Platform">🔗 View Project</a>
+<img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white"/>
 
-### ⚙️ 03. Employee Raise Issue – ServiceNow
+<div align="center">
 
-A ServiceNow application that helps employees raise workplace issues and track their progress.
+<a href="https://github.com/rishini777/Book-A-Doctor-System">🔗 EXPLORE PROJECT</a>
 
-**Technologies:** ServiceNow, JavaScript, Client Scripts, UI Policies, Business Rules.
+</div>
 
-<a href="https://github.com/rishini777/Employee-Raise-Issue-ServiceNow">🔗 View Project</a>
+</td>
 
-### 🔬 MORE PROJECTS
+<td width="50%" valign="top">
 
-| Project | Description |
-|---|---|
-| [HematoVision](https://github.com/rishini777/HematoVision) | AI-powered blood cell analysis |
-| [AuraLibrary](https://github.com/rishini777/AuraLibrary-AI-Smart-Management-System) | AI Smart Library Management |
-| [Flutter Projects](https://github.com/rishini777/Flutter-Projects) | Flutter application development |
-| [Portfolio](https://github.com/rishini777/portfolio) | Personal portfolio website |
+<h3 align="center">⚙️ ServiceNow Employee Issue</h3>
+
+<div align="center">
+
+<a href="https://github.com/rishini777/Employee-Raise-Issue-ServiceNow">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=rishini777&repo=Employee-Raise-Issue-ServiceNow&theme=tokyonight&hide_border=true" width="100%"/>
+</a>
+
+</div>
+
+An employee issue management application built on the ServiceNow platform to streamline issue reporting and tracking.
+
+**Tech Stack**
+
+<img src="https://img.shields.io/badge/ServiceNow-293E40?logo=servicenow&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black"/>
+
+<div align="center">
+
+<a href="https://github.com/rishini777/Employee-Raise-Issue-ServiceNow">🔗 EXPLORE PROJECT</a>
+
+</div>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🧠 Mental Wellness Platform</h3>
+
+<div align="center">
+
+<a href="https://github.com/rishini777/Mental-Wellness-Platform">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=rishini777&repo=Mental-Wellness-Platform&theme=tokyonight&hide_border=true" width="100%"/>
+</a>
+
+</div>
+
+An AI-powered anonymous platform for emotional wellness, mood tracking and supportive community interaction.
+
+**Tech Stack**
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI-Exploration-blueviolet"/>
+
+<div align="center">
+
+<a href="https://github.com/rishini777/Mental-Wellness-Platform">🔗 EXPLORE PROJECT</a>
+
+</div>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🔬 HematoVision</h3>
+
+<div align="center">
+
+<a href="https://github.com/rishini777/HematoVision">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=rishini777&repo=HematoVision&theme=tokyonight&hide_border=true" width="100%"/>
+</a>
+
+</div>
+
+An AI-powered web application for blood cell analysis and disease detection using deep learning.
+
+**Tech Stack**
+
+<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?logo=tensorflow&logoColor=white"/>
+
+<div align="center">
+
+<a href="https://github.com/rishini777/HematoVision">🔗 EXPLORE PROJECT</a>
+
+</div>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### 🌟 MORE PROJECTS
+
+<a href="https://github.com/rishini777/AuraLibrary-AI-Smart-Management-System">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=rishini777&repo=AuraLibrary-AI-Smart-Management-System&theme=tokyonight&hide_border=true"/>
+</a>
+
+<a href="https://github.com/rishini777/Flutter-Projects">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=rishini777&repo=Flutter-Projects&theme=tokyonight&hide_border=true"/>
+</a>
+
+</div>
 
 ---
 
@@ -143,7 +240,7 @@ A ServiceNow application that helps employees raise workplace issues and track t
 
 ## 🐍 CONTRIBUTION SNAKE
 
-<img src="https://raw.githubusercontent.com/rishini777/rishini777/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
+<img src="https://raw.githubusercontent.com/rishini777/rishini777/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
@@ -163,9 +260,7 @@ A ServiceNow application that helps employees raise workplace issues and track t
 
 👩‍💻 Team Lead – MIC Hackathon
 
-🎓 ServiceNow Certified System Administrator (CSA)
-
-📚 Currently learning ServiceNow Application Development (CAD)
+🎓 ServiceNow Certified System Administrator
 
 </div>
 
@@ -175,7 +270,7 @@ A ServiceNow application that helps employees raise workplace issues and track t
 
 ## 🌱 CURRENTLY LEARNING
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Mastering+JavaScript+Fundamentals;Practising+Python+and+OOP;Learning+Data+Structures+and+Algorithms;Exploring+ServiceNow+Development;Building+Full+Stack+Applications" alt="Learning Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Mastering+JavaScript+Fundamentals;Practising+Python+and+OOP;Learning+Data+Structures+and+Algorithms;Exploring+ServiceNow+Development;Building+Full+Stack+Applications"/>
 
 </div>
 
@@ -186,22 +281,20 @@ A ServiceNow application that helps employees raise workplace issues and track t
 ## 🤝 LET'S CONNECT
 
 <a href="https://www.linkedin.com/in/rishini-tummuru/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="https://github.com/rishini777">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://rishini777.github.io/portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-Visit-00D4FF?style=for-the-badge&logo=googlechrome"/>
 </a>
 
 <br/><br/>
 
 📧 **rishini777@gmail.com**
-
-<br/>
 
 ### 💙 Thanks for visiting my profile!
 
