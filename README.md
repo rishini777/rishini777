@@ -73,114 +73,81 @@ Hey! I'm **Rishini Tummuru**, a Computer Science undergraduate passionate about 
 <div align="center">
 
 
-## ✨ Featured Projects
 
-<p align="center">
-  <i>A few things I've built, explored, and learned along the way.</i>
-</p>
+<h2 align="center">✨ Featured Projects</h2>
+<p align="center">A few things I've built, explored, and learned along the way.</p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
 <h3 align="center">🩺 Book A Doctor</h3>
 <p align="center">
-  <b>Healthcare Appointment Platform</b>
+<img src="assets/projects/book-a-doctor.png" width="100%" alt="Book A Doctor project illustration"/>
 </p>
-
+<p align="center">A full-stack healthcare platform for doctor discovery, appointment booking, and patient management.</p>
 <p align="center">
-  A full-stack healthcare platform where patients can discover doctors, book appointments, and manage their healthcare journey.
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
 </p>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+<a href="https://github.com/rishini777/Book-A-Doctor-System">🔗 Explore Project</a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/rishini777/Book-A-Doctor-System">
-    <img src="https://img.shields.io/badge/Explore_Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
 </td>
-<td width="50%" valign="top">
 
+<td width="50%" valign="top">
 <h3 align="center">⚙️ ServiceNow Employee Issue</h3>
 <p align="center">
-  <b>Employee Issue Management</b>
+<img src="assets/projects/servicenow-employee-issue.png" width="100%" alt="ServiceNow project illustration"/>
 </p>
-
+<p align="center">A ServiceNow application for structured employee issue reporting through Employee Center and Record Producer.</p>
 <p align="center">
-  A ServiceNow application designed to simplify employee issue reporting, assignment, and tracking through a structured workflow.
+<img src="https://img.shields.io/badge/ServiceNow-81B5A1?style=flat-square&logo=servicenow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Record_Producer-5965E0?style=flat-square"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 </p>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/ServiceNow-81B5A1?style=flat-square&logo=servicenow&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<a href="https://github.com/rishini777/Employee-Raise-Issue-ServiceNow">🔗 Explore Project</a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/rishini777/Employee-Raise-Issue-ServiceNow">
-    <img src="https://img.shields.io/badge/Explore_Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
 </td>
 </tr>
 
 <tr>
 <td width="50%" valign="top">
-
 <h3 align="center">🧠 Mental Wellness Platform</h3>
 <p align="center">
-  <b>AI-Powered Emotional Wellness</b>
+<img src="assets/projects/mental-wellness.png" width="100%" alt="Mental Wellness project illustration"/>
 </p>
-
+<p align="center">An anonymous emotional wellness platform with mood tracking, journaling, sentiment analysis, and supportive communities.</p>
 <p align="center">
-  An anonymous digital platform that encourages emotional expression through mood tracking, journaling, and supportive community interaction.
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
 </p>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI-8B5CF6?style=flat-square" />
+<a href="https://github.com/rishini777/Mental-Wellness-Platform">🔗 Explore Project</a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/rishini777/Mental-Wellness-Platform">
-    <img src="https://img.shields.io/badge/Explore_Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
 </td>
-<td width="50%" valign="top">
 
+<td width="50%" valign="top">
 <h3 align="center">🔬 HematoVision</h3>
 <p align="center">
-  <b>Deep Learning for Blood Cell Analysis</b>
+<img src="assets/projects/hematovision.png" width="100%" alt="HematoVision project illustration"/>
 </p>
-
+<p align="center">An AI-powered web application for blood cell image analysis and disease detection using deep learning.</p>
 <p align="center">
-  An AI-powered application that explores blood cell image analysis and disease detection using deep learning techniques.
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Deep_Learning-FF8C00?style=flat-square"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
 </p>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Deep_Learning-FF8C00?style=flat-square" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+<a href="https://github.com/rishini777/HematoVision">🔗 Explore Project</a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/rishini777/HematoVision">
-    <img src="https://img.shields.io/badge/Explore_Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
 </td>
 </tr>
 </table>
+
 
 
 ### 🌟 MORE PROJECTS
